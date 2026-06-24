@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "text": "The quick brown fox jumps over the lazy dog.",
+    "difficulty": "easy",
+    "tags": ["pangram", "basic"]
+  },
+  {
+    "id": 2,
+    "text": "While writing code, remember: `x = total_weight / count;` if `count != 0` else `0;`.",
+    "difficulty": "hard",
+    "tags": ["code", "symbols"]
+  },
+  {
+    "id": 3,
+    "text": "Wait! shouted the driver, slam-braking the vehicle. \"Did you see that? It looked—well, it looked completely surreal.\"",
+    "difficulty": "medium",
+    "tags": ["punctuation", "dialogue"]
+  },
+  {
+    "id": 4,
+    "text": "The global population reached 8,000,000,000 in late 2022, marking a 100% increase since the mid-1970s.",
+    "difficulty": "medium",
+    "tags": ["numbers", "percentages"]
+  },
+  {
+    "id": 5,
+    "text": "Look at the stars look look at them look at all the many of them rising into the night sky sky sky sky singing as they come up out of the sea into the mountains and then down into the deep dark valley.",
+    "difficulty": "hard",
+    "tags": ["endurance", "prose"]
+  }
+]   
