@@ -27,12 +27,12 @@ class TextProvider:
         self._word_cache[language_name] = words
         return words
 
-    def generate_word_pool(self, count: int = 10, language: str = None) -> str:
-        lang = language or self.default_language
+    def generate_word_pool(self, count: int = 10, language: str = None) -> list[str] | None:
+        language_chosen = language or self.default_language
         try:
-            words = self._load_language_file(lang)
+            words = self._load_language_file(language_chosen)
         except FileNotFoundError:
-            words = ["no", "text" "found"]
+            return None
 
         selected_words = random.choices(words, k=count)
         
